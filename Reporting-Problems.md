@@ -1,0 +1,1 @@
+If you run into a problem/bug please [report](https://github.com/Softwareprojekt2015/Softwareprojekt2015/issues) (create new issue) it and we try our best to fix it as soon as possible. 
